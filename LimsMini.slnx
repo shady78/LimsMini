@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LimsMini.Application.Contracts/LimsMini.Application.Contracts.csproj" />
+    <Project Path="src/LimsMini.Application/LimsMini.Application.csproj" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Project Path="src/LimsMini.DbMigrator/LimsMini.DbMigrator.csproj" />
+    <Project Path="src/LimsMini.Domain.Shared/LimsMini.Domain.Shared.csproj" />
+    <Project Path="src/LimsMini.Domain/LimsMini.Domain.csproj" />
+    <Project Path="src/LimsMini.EntityFrameworkCore/LimsMini.EntityFrameworkCore.csproj" />
+    <Project Path="src/LimsMini.HttpApi.Client/LimsMini.HttpApi.Client.csproj" />
+    
+    <Project Path="src/LimsMini.HttpApi.Host/LimsMini.HttpApi.Host.csproj" />
+    <Project Path="src/LimsMini.HttpApi/LimsMini.HttpApi.csproj" />
+    
+    
+    
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/LimsMini.Application.Tests/LimsMini.Application.Tests.csproj" />
+    <Project Path="test/LimsMini.Domain.Tests/LimsMini.Domain.Tests.csproj" />
+    <Project Path="test/LimsMini.EntityFrameworkCore.Tests/LimsMini.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/LimsMini.HttpApi.Client.ConsoleTestApp/LimsMini.HttpApi.Client.ConsoleTestApp.csproj" />
+    
+    <Project Path="test/LimsMini.TestBase/LimsMini.TestBase.csproj" />
+    
+  </Folder>
+</Solution>
